@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "ReadbytheBeach/my_lerobot",
+  "primary_language": "zh-CN",
+  "updated_on": "2026-12-03",
+  "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
+  "categories": [
+    {
+      "id": "deployment",
+      "title_zh": "部署与推理",
+      "title_en": "Deployment and Inference"
+    }
+  ],
+  "kinds": {
+    "research_report": {
+      "title_zh": "技术调研",
+      "title_en": "Research review"
+    },
+    "design_proposal": {
+      "title_zh": "设计方案",
+      "title_en": "Design proposal"
+    },
+    "experiment_report": {
+      "title_zh": "实验记录",
+      "title_en": "Experiment report"
+    },
+    "technical_guide": {
+      "title_zh": "技术导读",
+      "title_en": "Technical guide"
+    },
+    "hardware_project": {
+      "title_zh": "硬件入口",
+      "title_en": "Hardware project"
+    },
+    "translation": {
+      "title_zh": "工程参考译文",
+      "title_en": "Engineering reference translation"
+    }
+  },
+  "evidence_tags": {
+    "FACT": {
+      "title_zh": "来源事实",
+      "description_zh": "可核查的项目、文档或源码事实，不自动表示本项目运行通过。"
+    },
+    "AUTHOR_REPORT": {
+      "title_zh": "外部报告",
+      "description_zh": "项目作者、论文作者、独立复现者或外部评测方报告的结果，保留归属和条件。"
+    },
+    "AUTHOR_HYPOTHESIS": {
+      "title_zh": "作者假说",
+      "description_zh": "原作者提出的假说，不升级为已验证结论。"
+    },
+    "LOCAL_RESULT": {
+      "title_zh": "本地记录",
+      "description_zh": "仓库记录的本地实验、失败尝试、工具检查或合成数据结果，保留实际范围。"
+    },
+    "DISCUSSION": {
+      "title_zh": "分析推断",
+      "description_zh": "调研中的解释、推断或类比。"
+    },
+    "PROPOSAL": {
+      "title_zh": "设计建议",
+      "description_zh": "待实施或验证的设计与实验建议。"
+    },
+    "USER_CONTEXT": {
+      "title_zh": "用户前提",
+      "description_zh": "用户提供的应用条件，不据此补造未知规格。"
+    }
+  },
+  "reading_routes": [
+    {
+      "title_zh": "理解远程推理与部署",
+      "title_en": "Understand remote inference and deployment",
+      "document_ids": [
+        "LR-001"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "LR-001",
+      "path": "remote-inference/remote-inference.zh-CN.md",
+      "title_zh": "异步推理：实现与设计参考",
+      "title_en": "Asynchronous Inference: Implementation and Design Reference",
+      "kind": "translation",
+      "category": "deployment",
+      "language": "zh-CN",
+      "evidence_as_of": null,
+      "indexed_on": "2026-12-03",
+      "topics_zh": [
+        "远程推理",
+        "动作块",
+        "Zenoh",
+        "RTC"
+      ],
+      "topics_en": [
+        "Remote inference",
+        "Action chunks",
+        "Zenoh",
+        "RTC"
+      ],
+      "question_zh": "LeRobot v0.7.0 如何在策略服务器异步预测时继续执行本地控制，并验证新动作是否可执行？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "机器人端采集观测和下发动作，策略服务器通过 Zenoh 为单个获准会话预测动作块。"
+        },
+        {
+          "tag": "FACT",
+          "text_zh": "客户端使用动作提交游标和本地时限检查预测结果，支持追加、对齐、可选混合及符合检查点契约的 RTC。"
+        },
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "上游 README 记录 ACT、SmolVLA 等的远程实机示例，仍有多种检查点和部署拓扑待验收。"
+        }
+      ],
+      "scope_zh": "译自上游 v0.7.0 工程参考。实机示例由上游报告，本仓库收录译文和入门演示。",
+      "related_ids": []
+    }
+  ]
+}
