@@ -21,6 +21,8 @@ indexed_on: "2026-12-03"
 
 **适用边界：** 译自上游 v0.7.0 工程参考。实机示例由上游报告，本仓库收录译文和入门演示。
 
+**相关文档：** [LR-002 LeRobot v0.7.0 中文深度调研](../lerobot-v0.7.0/lerobot-v0.7.0-research.zh-CN.md)
+
 [返回总目录 · Research Index](../README.md)
 <!-- END GENERATED READING SUMMARY -->
 

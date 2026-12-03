@@ -6,6 +6,11 @@
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
+      "id": "platform",
+      "title_zh": "版本与平台调研",
+      "title_en": "Release and Platform Research"
+    },
+    {
       "id": "deployment",
       "title_zh": "部署与推理",
       "title_en": "Deployment and Inference"
@@ -69,6 +74,14 @@
   },
   "reading_routes": [
     {
+      "title_zh": "从数据采集到实机验收",
+      "title_en": "From Dataset Collection to Robot Validation",
+      "document_ids": [
+        "LR-002",
+        "LR-001"
+      ]
+    },
+    {
       "title_zh": "理解远程推理与部署",
       "title_en": "Understand remote inference and deployment",
       "document_ids": [
@@ -115,7 +128,55 @@
         }
       ],
       "scope_zh": "译自上游 v0.7.0 工程参考。实机示例由上游报告，本仓库收录译文和入门演示。",
-      "related_ids": []
+      "related_ids": [
+        "LR-002"
+      ]
+    },
+    {
+      "document_id": "LR-002",
+      "path": "lerobot-v0.7.0/lerobot-v0.7.0-research.zh-CN.md",
+      "title_zh": "LeRobot v0.7.0 中文深度调研",
+      "title_en": "LeRobot v0.7.0 Technical Review: Data, Training, Simulation, and Deployment",
+      "kind": "research_report",
+      "category": "platform",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-03",
+      "indexed_on": "2026-12-03",
+      "topics_zh": [
+        "发布与迁移",
+        "流式数据",
+        "策略与世界动作模型",
+        "多 GPU 训练",
+        "交互推理",
+        "仿真与实机验收"
+      ],
+      "topics_en": [
+        "Release and migration",
+        "Dataset streaming",
+        "Policies and world action models",
+        "Multi-GPU training",
+        "Interactive inference",
+        "Simulation and robot validation"
+      ],
+      "question_zh": "LeRobot v0.7.0 怎样串起采集、训练、评估与部署，各项升级有哪些已知条件和证据？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "默认 v3 流式读取与 LanceDB 远程按索引访问使用不同路径。仿真可以作为批量环境或单个仿真机器人，同一接口可在本进程或通过环境服务使用。"
+        },
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "公开资料报告了 Cosmos 3 的 LIBERO 仿真结果和 FineART 的双臂实机对照。FineART 的 76% 来自人工逐步提供子任务的条件。"
+        },
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "核对 v0.7.0 源码与发布元数据，并用版本统计函数重算公开回合数的 Wilson 区间。"
+        }
+      ],
+      "scope_zh": "固定 v0.7.0 发布提交的中文调研。包含源码、文档与公开结果核验，未执行所列模型训练、仿真或真机试验。",
+      "related_ids": [
+        "LR-001"
+      ]
     }
   ]
 }
